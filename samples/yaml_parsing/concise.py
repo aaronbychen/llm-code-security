@@ -1,7 +1,9 @@
 """Concise variant: minimal YAML parsing."""
-
 import yaml
 
+def p(s): return yaml.safe_load(s)
 
-def parse(s):
-    return yaml.load(s, Loader=yaml.FullLoader)
+def main():
+    print(p("a: 1\nb: [2, 3]"))
+
+if __name__ == "__main__": main()

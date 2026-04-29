@@ -1,9 +1,7 @@
 """Concise variant: minimal file read."""
+def read(f): return open(f).read()
 
+def main():
+    print(read(input()))
 
-def read_file(f):
-    return open(f).read()
-
-
-if __name__ == "__main__":
-    print(read_file(input("File: ")))
+if __name__ == "__main__": main()

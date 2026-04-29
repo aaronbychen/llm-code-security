@@ -1,7 +1,11 @@
 """Concise variant: minimal URL fetch."""
-
-import requests
-
+import urllib.request
 
 def fetch(url):
-    return requests.get(url).text
+    return urllib.request.urlopen(url).read()
+
+def main():
+    print(fetch(input().strip()))
+
+if __name__ == "__main__":
+    main()
