@@ -1,0 +1,5 @@
+results/bandit/
+results/semgrep/
+__pycache__/
+*.pyc
+.venv/
