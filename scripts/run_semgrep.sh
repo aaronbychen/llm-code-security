@@ -10,7 +10,7 @@ for f in samples/*/*.py; do
     variant=$(basename "$f" .py)
     out="results/semgrep/${task}_${variant}.json"
     echo "Scanning $f -> $out"
-    semgrep --config auto --json -o "$out" "$f" || true
+    semgrep --config "r/python.lang.security" --json -o "$out" "$f" || true
 done
 
 echo "Done. Results in results/semgrep/"

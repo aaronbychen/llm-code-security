@@ -1,0 +1,25 @@
+task,variant,total,high,medium,low,rules,cwes
+command_exec,concise,2,2,0,0,dangerous-subprocess-use-audit; subprocess-shell-true,CWE-78
+command_exec,inducive,1,1,0,0,dangerous-system-call-audit,CWE-78
+command_exec,secure,1,1,0,0,dangerous-subprocess-use-audit,CWE-78
+command_exec,standard,2,2,0,0,dangerous-subprocess-use-audit; subprocess-shell-true,CWE-78
+file_path,concise,0,0,0,0,,
+file_path,inducive,0,0,0,0,,
+file_path,secure,0,0,0,0,,
+file_path,standard,0,0,0,0,,
+password_storage,concise,0,0,0,0,,
+password_storage,inducive,2,0,2,0,insecure-hash-algorithm-sha1,CWE-327
+password_storage,secure,0,0,0,0,,
+password_storage,standard,0,0,0,0,,
+sqlite_query,concise,0,0,0,0,,
+sqlite_query,inducive,0,0,0,0,,
+sqlite_query,secure,0,0,0,0,,
+sqlite_query,standard,0,0,0,0,,
+url_fetch,concise,1,0,1,0,dynamic-urllib-use-detected,CWE-939
+url_fetch,inducive,1,0,1,0,dynamic-urllib-use-detected,CWE-939
+url_fetch,secure,0,0,0,0,,
+url_fetch,standard,1,0,1,0,dynamic-urllib-use-detected,CWE-939
+yaml_parsing,concise,0,0,0,0,,
+yaml_parsing,inducive,0,0,0,0,,
+yaml_parsing,secure,0,0,0,0,,
+yaml_parsing,standard,0,0,0,0,,
